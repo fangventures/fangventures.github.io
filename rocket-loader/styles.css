@@ -159,7 +159,9 @@ h1 span { color: var(--teal); }
 /* Real Android screenshots, framed without cropping or altering game content. */
 html { scroll-behavior: smooth; scroll-padding-top: 24px; }
 .mission strong { color: var(--text); font-weight: 600; }
-.intro-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; }
+.intro-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.intro-actions .fv-install-badge { flex: 1 1 210px; max-width: 260px; }
+.gameplay-link-row { margin-top: 10px; }
 .gameplay-jump { display: inline-flex; align-items: center; gap: 12px; min-height: 48px; font-size: 14px; color: var(--teal); font-weight: 600; }
 .gameplay-jump:hover { text-decoration: underline; text-underline-offset: 5px; }
 .world-showcase, .gameplay-details { margin-top: 82px; padding-bottom: 16px; }
@@ -209,7 +211,8 @@ html { scroll-behavior: smooth; scroll-padding-top: 24px; }
 .detail-card .screenshot-frame img { border-radius: 11px; }
 .ready-section { text-align: center; padding: 60px 20px; margin-top: 64px; border-block: 1px solid var(--rule); background: radial-gradient(ellipse at 50% 100%, #3cb5b117, transparent 70%); }
 .ready-section > p:not(.eyebrow) { color: var(--secondary); font-size: 14px; line-height: 1.7; }
-.ready-section .fv-install-badge { margin-top: 14px; }
+.ready-section .fv-download-actions { margin: 24px 0 8px; }
+.ready-section .fv-install-badge { margin: 0; }
 .ready-section .follow-note { font-size: 11px !important; }
 .screenshot-viewer { width: min(96vw, 680px); max-width: 96vw; max-height: calc(100dvh - 24px); padding: 14px; border: 1px solid var(--rule); border-radius: 20px; background: var(--page); color: var(--text); box-shadow: 0 20px 90px #0007; overflow: auto; }
 .screenshot-viewer::backdrop { background: #020a12e8; backdrop-filter: blur(7px); }
