@@ -209,6 +209,15 @@ html { scroll-behavior: smooth; scroll-padding-top: 24px; }
 .detail-card .gameplay-figure { margin: 0; }
 .detail-card .screenshot-frame { padding: 4px; border-radius: 16px; }
 .detail-card .screenshot-frame img { border-radius: 11px; }
+.launch-preview .screenshot-frame img { display: block; aspect-ratio: 2 / 3; }
+.launch-preview-controls { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 12px; margin: 10px 0 8px; }
+.launch-preview-controls a, .launch-preview-toggle { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; color: var(--teal); font: 600 12px/1.3 Outfit, sans-serif; }
+.launch-preview-toggle { padding: 6px 12px; border: 1px solid var(--rule); border-radius: 22px; background: transparent; cursor: pointer; }
+.launch-preview-toggle[hidden] { display: none; }
+.launch-preview-toggle:disabled { cursor: default; opacity: .65; }
+.launch-preview-controls a:hover, .launch-preview figcaption a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.launch-preview-toggle:focus-visible, .launch-preview-controls a:focus-visible, .launch-preview figcaption a:focus-visible { outline: 3px solid var(--teal); outline-offset: 4px; }
+.launch-preview figcaption a { display: inline-flex; align-items: center; gap: 4px; min-height: 36px; color: var(--teal); }
 .ready-section { text-align: center; padding: 60px 20px; margin-top: 64px; border-block: 1px solid var(--rule); background: radial-gradient(ellipse at 50% 100%, #3cb5b117, transparent 70%); }
 .ready-section > p:not(.eyebrow) { color: var(--secondary); font-size: 14px; line-height: 1.7; }
 .ready-section .fv-download-actions { margin: 24px 0 8px; }
