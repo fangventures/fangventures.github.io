@@ -4,3 +4,24 @@ The hero artwork was generated for Fang Ventures and selected by the owner. This
 The image is promotional illustration, not a gameplay screenshot.
 
 Local Outfit and DM Sans fonts and Fang Ventures branding reuse the existing website assets and licenses.
+
+Gameplay gallery — added December 11, 2026
+
+Five genuine Android 1080×1920 captures from Rocket Loader 1.0, source commit 66d3f276b7cfb8324ef8e14b3494634c11638c1d. Captured on the test emulator on November 24, 2026 and used for the Google Play listing. Files are copied byte-for-byte: no crop, retouch, compositing, generated gameplay or removed ads. CSS provides the surrounding frame only. Full-size viewing displays the entire original capture.
+
+Source repository: https://github.com/victorfang/rocket_loader_game
+Source directory: docs/google-play/screenshots/android-1.0/
+The Medium/Hard captures show the device-local ad-free state earned in the native QA run; the website still discloses ads. The screenshots show actual free SF levels and free first Moon/Mars levels. Gameplay screenshots are separate from the promotional hero illustration.
+
+earth-sf-medium.png ← san-francisco-level-18-medium.png
+SHA-256: 00aa21c7aaa9268515b133046e211114c59621a096451b8702f6cdcceca32568
+moon-base.png ← moon-base-level-1.png
+SHA-256: 1ac6f6378f7ee30dec652675a6ff91b6fb431d4d2ba3cee7f400bbd8a28a81cf
+mars-ares.png ← mars-outpost-level-1.png
+SHA-256: e4298d66ba56565dd293352abc9aa38cf56e1c7e16335acd875e7358049d21c6
+earth-sf-hard-night.png ← san-francisco-level-28-hard-night.png
+SHA-256: e5483a1b47b09578e3930045c2be8489332575df3932422903fd37f84fdc9393
+moon-launch.png ← moon-rocket-launch.png
+SHA-256: dc0cd2783f14bf7a7c64270a9b2636d4876c82d337f574cec8e66138ad4c15a5
+
+Copyright © 2026 Fang.Ventures. Austin, TX, USA. All rights reserved. Android system UI and third-party marks remain their respective owners’ property.
