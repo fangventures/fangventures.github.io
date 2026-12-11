@@ -393,3 +393,10 @@ h2 { font-family: var(--head); font-size: clamp(43px, 4.65vw, 64px); line-height
 .art-loader { background: #071623; }
 .art-loader .cover-art { object-fit: contain; }
 @media (hover: hover) { .game-link:hover .art-loader .cover-art { transform: none; } }
+
+/* Android downloads alongside existing Apple links. */
+.game-actions .install-badge + .install-badge { display: flex; margin-top: 10px; }
+.feature-android-link { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 13px; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+
+[data-site="home"] .games-section .section-heading > p { color: var(--ink); }
+[data-site="home"] .games-section .section-heading .quiet-link { color: inherit; font-size: 14px; min-height: 44px; }
