@@ -25,3 +25,7 @@ moon-launch.png ← moon-rocket-launch.png
 SHA-256: dc0cd2783f14bf7a7c64270a9b2636d4876c82d337f574cec8e66138ad4c15a5
 
 Copyright © 2026 Fang.Ventures. Austin, TX, USA. All rights reserved. Android system UI and third-party marks remain their respective owners’ property.
+
+Moon launch animation — December 11, 2026
+
+moon-launch-loop-v1.gif and moon-launch-poster-v1.jpg are AI-illustrated promotional previews, not Android recordings. They replace the still in the launch feature card only; the unchanged moon-launch.png remains linked as original gameplay. Built-in image generation produced a Moon background and transparent rocket using the original gameplay capture as the design reference. A local deterministic renderer adds rocket motion, ignition, exhaust, and dust. See moon-launch-animation-v1.md for source files, exact prompts, rendering, and encoding.
