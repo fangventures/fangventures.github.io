@@ -1,26 +1,6 @@
 "use strict";
 
-// Only add verified public listings. A null URL leaves an honest status card.
-const storeLinks = Object.freeze({ ios: null, android: null });
-const storeHosts = { ios: "apps.apple.com", android: "play.google.com" };
-for (const [platform, href] of Object.entries(storeLinks)) {
-  if (!href) continue;
-  try {
-    const url = new URL(href);
-    if (url.protocol !== "https:" || url.hostname !== storeHosts[platform]) continue;
-    const card = document.querySelector(`[data-platform="${platform}"]`);
-    const link = document.createElement("a");
-    link.className = card.className;
-    link.href = url.href;
-    link.dataset.platform = platform;
-    link.innerHTML = card.innerHTML;
-    link.querySelector(".platform-status").textContent = platform === "ios" ? "Download on the App Store ↗" : "Get it on Google Play ↗";
-    card.replaceWith(link);
-  } catch { /* Keep the status card if a configured URL is invalid. */ }
-}
-if (Object.values(storeLinks).every(Boolean)) {
-  document.querySelector(".availability-note").textContent = "More platforms coming soon.";
-}
+// Verified store links are rendered directly in index.html and work without JavaScript.
 
 // This sample uses the shipped Paris puzzle p001. It has no wallet, ads, or saves.
 const answers = [
