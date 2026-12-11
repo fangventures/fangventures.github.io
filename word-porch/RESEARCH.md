@@ -2,6 +2,8 @@
 
 Checked December 11, 2026. The public section summarizes research on other puzzles and activities in older adults. Word Porch has not been clinically tested. Keep study design and population beside the numbers; do not turn associations into prevention claims or imply journal endorsement.
 
+Readability: use 21px body text, 18px source links, 20px limitations and 60px-or-larger figures at the standard text setting. The existing Larger text control scales all of these. Keep journal names visible, each “Read study” link comfortably tappable, and the relative-risk qualifier beside the percentage. Verify both themes and 320px-wide screens without horizontal scrolling.
+
 | Card | Original research | Scope and limits |
 | --- | --- | --- |
 | 19,078 adults | Brooker et al., *International Journal of Geriatric Psychiatry* (2019), [doi:10.1002/gps.5033](https://pubmed.ncbi.nlm.nih.gov/30443984/) | Cross-sectional PROTECT analysis, ages 50–93. More frequent self-reported word-puzzle use was associated with stronger cognitive test performance. The sample count is not an effect size; causation was not established. Published online in 2018, journal issue in 2019. |
