@@ -23,14 +23,17 @@
 @media(max-width:600px){.site-header .brand img{width:48px;height:48px;border-radius:9px}.hero-brand{margin-inline:0}.hero-brand .postcard-city{font-size:1.08rem}.download-icon{width:128px;height:128px;border-radius:24px}}
 
 /* Copyright (c) Victor Fang, 2026. Research context and accessible source links. */
-.research-section{background:#eeefe5;border-bottom:1px solid var(--line)}
-.research-intro{max-width:760px}.research-intro>p:last-child{font-size:1rem;line-height:1.8;margin-top:24px}
-.research-context{font-size:1rem;margin-top:34px;color:var(--green)}
-.research-stats{list-style:none;padding:0;margin:20px 0 28px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-.research-stats li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:26px;display:flex;flex-direction:column;align-items:flex-start}
-.research-stats strong{font:400 3.2rem/1.1 Georgia,serif;color:var(--green)}.research-stats p{font-size:1.05rem;line-height:1.5;margin-top:14px;max-width:240px}.research-stats span{font-size:.8rem;color:var(--muted);margin-top:auto;padding-top:18px}
-.research-note{font-size:.9rem;line-height:1.8;max-width:920px}.research-sources{display:flex;flex-wrap:wrap;align-items:center;gap:6px 24px;margin-top:22px;font-size:.85rem;line-height:1.6}.research-sources>span{font-weight:650}.research-sources a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
-@media(max-width:850px){.research-stats{gap:14px}.research-stats li{padding:20px}.research-stats p{font-size:1rem}}
-@media(max-width:600px){.research-stats{grid-template-columns:1fr;gap:14px}.research-stats li{display:grid;grid-template-columns:100px minmax(0,1fr);gap:0 16px;align-items:center;padding:20px}.research-stats strong{font-size:2.7rem;grid-row:1/3}.research-stats p{margin:0;max-width:none}.research-stats span{margin:0;padding-top:6px}.research-intro>p:last-child,.research-context,.research-note{font-size:.95rem}.research-sources{display:grid;font-size:.9rem;gap:8px}.research-sources a{padding-block:4px}}
+.research-section{background:var(--sage);border-bottom:1px solid var(--line);scroll-margin-top:90px}
+.research-intro{max-width:850px}.research-intro>p:last-child{font-size:1rem;line-height:1.6;margin-top:20px}
+.research-stats{list-style:none;padding:0;margin:32px 0 24px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.research-stats li{min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:28px;display:flex;flex-direction:column;align-items:flex-start}
+.research-kind{font-size:.75rem;font-weight:600;line-height:1.4;color:var(--muted);margin-bottom:20px}
+.research-stats strong{font:400 clamp(2.6rem,4.5vw,3.2rem)/1.1 Georgia,serif;letter-spacing:-.03em;color:var(--green);white-space:nowrap}.research-stats strong small{font-size:.42em;letter-spacing:0}
+.research-stats h3{font-family:inherit;font-size:1rem;font-weight:650;line-height:1.4;margin:8px 0 0;color:var(--green)}
+.research-stats p{font-size:.95rem;line-height:1.55;margin:16px 0 20px}
+.research-stats a{font-size:.75rem;line-height:1.5;min-height:44px;display:block;align-content:center;margin-top:auto;padding-top:12px;width:100%;border-top:1px solid var(--line);text-underline-offset:3px;overflow-wrap:anywhere}.research-stats a span{white-space:nowrap}
+.research-note{font-size:.85rem;line-height:1.65;max-width:920px}
+@media(max-width:1000px){.research-stats{grid-template-columns:1fr;gap:16px}.research-stats li{display:grid;grid-template-columns:minmax(150px,.7fr) minmax(0,1.3fr);column-gap:26px;align-items:start}.research-kind{grid-column:1/-1;margin-bottom:14px}.research-stats strong{font-size:2.8rem;grid-column:1;grid-row:2}.research-stats h3{grid-column:1;grid-row:3}.research-stats p{grid-column:2;grid-row:2/4;margin:0}.research-stats a{grid-column:1/-1;margin-top:18px}}
+@media(max-width:600px){.research-stats li{display:flex;padding:22px;gap:0}.research-kind{margin-bottom:14px}.research-stats strong{font-size:2.8rem}.research-stats h3{margin-top:6px}.research-stats p{margin:14px 0 18px}.research-stats a{margin-top:auto;font-size:.8rem}.research-note{font-size:.9rem}}
 
 .footer-links{flex-wrap:wrap;justify-content:center}
