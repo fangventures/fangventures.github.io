@@ -1,0 +1,102 @@
+{
+  "purpose": "Polished artwork for messaging and social previews; never select gameplay screenshots.",
+  "updated": "2026-12-11",
+  "games": {
+    "rocketcarlanding": {
+      "name": "Rocket Car Landing",
+      "image": "https://fang.ventures/assets/games/rocket-car-landing-share-v1.jpg",
+      "source": "rocketcarlanding/assets/u-ramp-card-v1.jpg",
+      "dimensions": [
+        1200,
+        800
+      ],
+      "mime": "image/jpeg",
+      "bytes": 357982,
+      "sha256": "a2184b4e570c3f36c552fbbe663123b06a25ed96d0368c2266b3efc5356fcb8a",
+      "alt": "A rocket-powered silver car soaring above an illuminated U-shaped ramp at night.",
+      "pages": [
+        "rocketcarlanding/index.html",
+        "rocketcarlanding/privacy.html",
+        "rocketcarlanding/support.html",
+        "rocketcarlanding/terms.html"
+      ]
+    },
+    "word-porch": {
+      "name": "Word Porch",
+      "image": "https://fang.ventures/assets/games/word-porch-share-v1.jpg",
+      "source": "word-porch/assets/san-francisco.webp",
+      "dimensions": [
+        1200,
+        799
+      ],
+      "mime": "image/jpeg",
+      "bytes": 414803,
+      "sha256": "f2ead280e9a63ea5b940706646c2017bf64d2bb4f1499e23507ac1db8d025f47",
+      "alt": "A sunlit, flower-filled porch overlooking San Francisco Bay and the Golden Gate Bridge.",
+      "pages": [
+        "word-porch/index.html",
+        "word-porch/privacy.html",
+        "word-porch/support.html",
+        "word-porch/terms.html"
+      ]
+    },
+    "hurricanehero": {
+      "name": "Hurricane Hero",
+      "image": "https://fang.ventures/assets/games/hurricane-hero-share-v1.jpg",
+      "source": "hurricanehero/social-preview.png",
+      "dimensions": [
+        1200,
+        630
+      ],
+      "mime": "image/jpeg",
+      "bytes": 105003,
+      "sha256": "ca668e3eb0e8f26708184c94ab44bd0a1ffad579039f2afd05f4f16cd97b2cc3",
+      "alt": "Hurricane Hero blue storm emblem and title on a pale sky background.",
+      "pages": [
+        "hurricanehero/index.html",
+        "hurricanehero/privacy.html",
+        "hurricanehero/support.html",
+        "hurricanehero/terms.html"
+      ]
+    },
+    "arrow-neon": {
+      "name": "Arrow Neon",
+      "image": "https://fang.ventures/assets/games/arrow-neon-share-v1.jpg",
+      "source": "arrow-neon/assets/social-preview.jpg",
+      "dimensions": [
+        1200,
+        630
+      ],
+      "mime": "image/jpeg",
+      "bytes": 234139,
+      "sha256": "9e5800c2208cbc718f693b7a4c1ea618fa7aa46da1615f12f682658985f3b85d",
+      "alt": "Arrow Neon title and Neon Keepers riding through a colorful Tokyo night.",
+      "pages": [
+        "arrow-neon/index.html",
+        "arrow-neon/privacy.html",
+        "arrow-neon/support.html",
+        "arrow-neon/terms.html"
+      ]
+    },
+    "rocket-loader": {
+      "name": "Rocket Loader: 3D Cargo Sort",
+      "image": "https://fang.ventures/rocket-loader/assets/rocket-loader-share-v2.jpg",
+      "source": "rocket-loader/assets/rocket-loader-share-v2.jpg",
+      "dimensions": [
+        1200,
+        585
+      ],
+      "mime": "image/jpeg",
+      "bytes": 272073,
+      "sha256": "a477eb7aede416094c0e12241de6d477577ca28473ddcbaa9af15a1ef43484fe",
+      "alt": "Rocket Loader launch artwork with a rocket, cargo truck, colorful crates, Earth, the Moon and Mars.",
+      "pages": [
+        "rocket-loader/index.html",
+        "rocket-loader/legal.html",
+        "rocket-loader/privacy.html",
+        "rocket-loader/support.html",
+        "rocket-loader/terms.html"
+      ]
+    }
+  }
+}
