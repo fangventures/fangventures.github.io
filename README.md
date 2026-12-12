@@ -43,3 +43,11 @@ Verified December 11, 2026 using Apple’s public lookup catalog (app ID **68461
 The App Store link replaces the previous TestFlight invitation on the homepage, games portfolio, Rocket Loader hero and closing CTA, support/download guidance, and every Rocket Loader footer. Search/social metadata and VideoGame JSON-LD now include iPhone, iPad and Android. The Android links and recently added launch animation are preserved.
 
 Historical context: build 1.0 (5) was previously submitted to the Rocket Loader Public Beta group, so the earlier website used “in review” labels. Public App Store distribution now supersedes that download guidance; this update does not assert a separate TestFlight review outcome.
+
+## Messaging and social preview artwork
+
+All five game landing pages and their support/privacy/terms/legal pages (21 pages) declare a single, static Open Graph image and matching X/Twitter large-image card. Previews use polished promotional artwork, never gameplay screenshots. Each page also includes the image MIME type, dimensions, descriptive alternative text, and an `image_src` fallback. The metadata is delivered in the initial HTML, before styles and scripts, so Messages does not need JavaScript. Game JSON-LD primary images match; screenshot galleries remain unchanged.
+
+The inventory, source artwork, dimensions, hashes, and covered pages are recorded in [`assets/games/share-previews.json`](assets/games/share-previews.json). The new JPEG exports preserve the original artwork without cropping. Rocket Loader reuses its approved Earth/Moon/Mars banner. Word Porch uses the scenic San Francisco artwork rather than the old banner containing the previous website address.
+
+When artwork changes, publish a new image filename, then update all pages in that game's inventory. Verify the public HTML and image URLs return HTTP 200 without authentication, with matching dimensions and image MIME types. Follow [Apple's Messages link-preview guidance](https://developer.apple.com/documentation/technotes/tn3156-create-rich-previews-for-messages). Messaging apps control final rendering and caching; already-sent previews may retain their earlier image. These tags control fang.ventures links, not Apple or Google store URLs.
