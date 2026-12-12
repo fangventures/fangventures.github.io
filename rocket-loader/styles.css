@@ -270,3 +270,8 @@ html { scroll-behavior: smooth; scroll-padding-top: 24px; }
   .viewer-image { width: 100%; max-height: none; }
   .viewer-heading { position: sticky; top: -14px; z-index: 1; padding-top: 8px; background: var(--page); }
 }
+
+/* Banner-style posters preserve the complete native screen and their own aspect ratio. */
+.marketing-poster .screenshot-frame { padding: 0; border-radius: 16px; overflow: hidden; }
+.marketing-poster .screenshot-frame img { display: block; aspect-ratio: auto; border-radius: 15px; }
+.destination-card .marketing-poster { width: 100%; max-width: 320px; }
