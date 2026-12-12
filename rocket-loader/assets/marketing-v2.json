@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-11",
+  "source_repository": "https://github.com/victorfang/rocket_loader_game",
+  "source_commit": "358b51c",
+  "ios_sources": "docs/app-store/screenshots/marketing-v1/",
+  "android_hard_source": "docs/google-play/screenshots/android-1.0/san-francisco-level-28-hard-night.png",
+  "background_provenance": "docs/app-store/screenshots/marketing-v1/provenance.json",
+  "method": "Deterministic layout with unchanged native gameplay; sips proportional JPEG exports. No generated gameplay.",
+  "cover_source": "public/brand/rocket-loader-hero.png",
+  "share_source": "docs/google-play/assets/feature-master.png",
+  "copyright": "Copyright \u00a9 2026 Fang.Ventures. Austin, TX, USA. All rights reserved.",
+  "assets": [
+    {
+      "file": "earth-gameplay-v2.jpg",
+      "bytes": 369599,
+      "sha256": "98108c64455b419b1154283a27a74a0cba9c42aab3d4c5ab126909b0eac9907d"
+    },
+    {
+      "file": "earth-hard-gameplay-v2.jpg",
+      "bytes": 408379,
+      "sha256": "c8d56d56c931c5c5a814759043991b31aacb76513e466c5c759332d1072f43f2"
+    },
+    {
+      "file": "mars-gameplay-v2.jpg",
+      "bytes": 358827,
+      "sha256": "a6d88b21f7eaba08a67389858a6fdd83ee1653651cae3d0f177a001af45aa836"
+    },
+    {
+      "file": "moon-gameplay-v2.jpg",
+      "bytes": 355310,
+      "sha256": "18deebc390c2767e26fb2b5a918231638571e01f71342f2b0e68713dcfe7fe39"
+    },
+    {
+      "file": "rocket-loader-cover-v2.jpg",
+      "bytes": 368329,
+      "sha256": "9b12a1df72c6cb9ef6d8881ed8484a2f30146a546065688a942a69974f19cca8"
+    },
+    {
+      "file": "rocket-loader-share-v2.jpg",
+      "bytes": 272073,
+      "sha256": "a477eb7aede416094c0e12241de6d477577ca28473ddcbaa9af15a1ef43484fe"
+    }
+  ]
+}
