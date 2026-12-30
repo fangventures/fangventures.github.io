@@ -401,3 +401,6 @@ h2 { font-family: var(--head); font-size: clamp(43px, 4.65vw, 64px); line-height
 
 [data-site="home"] .games-section .section-heading > p { color: var(--ink); }
 [data-site="home"] .games-section .section-heading .quiet-link { color: inherit; font-size: 14px; min-height: 44px; }
+
+#voynich-title a { display: inline-flex; align-items: center; gap: 0.4em; }
+#voynich-title img { flex: none; width: 1.5em; height: 1.5em; border-radius: 22%; }
