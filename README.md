@@ -21,12 +21,13 @@ Fang Ventures builds games and apps that make life better, explores frontier AI,
 - [Hurricane Hero](https://fang.ventures/hurricanehero/) — [Download on the App Store](https://apps.apple.com/us/app/hurricane-hero/id6824660926)
 - [Arrow Neon](https://fang.ventures/arrow-neon/) — [Download on the App Store](https://apps.apple.com/us/app/arrow-neon/id6825357648)
 - [Word Porch](https://fang.ventures/word-porch/) — [Available on the App Store](https://apps.apple.com/us/app/word-porch/id6826064587) · [Get it on Google Play](https://play.google.com/store/apps/details?id=com.fangventuresglobal.wordporch)
+- [Voynich Myth](https://fang.ventures/voynich/) — Coming soon to the App Store and Google Play. Try Turning Script on the game page. [Privacy Policy](https://fang.ventures/voynich/privacy.html) · [Terms of Service](https://fang.ventures/voynich/terms.html) · [Support](https://fang.ventures/voynich/support.html) · [Legal & Contact](https://fang.ventures/voynich/legal.html)
 
 Static pages include game artwork, videos, support and privacy documents. Shared studio branding is in `games/studio-brand.css`. The existing homepage, fonts and assets are preserved.
 
 ## Verified store availability
 
-The [FangVentures Google Play profile](https://play.google.com/store/apps/developer?id=FangVentures) lists Rocket Car Landing, Word Porch and Rocket Loader (verified December 11, 2026). The [Apple developer page](https://apps.apple.com/us/developer/fang-ventures-global-llc/id6824660928) lists Rocket Car Landing, Word Porch, Hurricane Hero and Arrow Neon. Rocket Loader’s public listing was separately verified on December 11, 2026 through Apple’s catalog and App Store page. All five games therefore have a public store listing, but not all five are on both platforms. Hurricane Hero and Arrow Neon do not currently appear in the Google Play catalog; Rocket Loader version 1.0 is now publicly available on the App Store for iPhone and iPad.
+The [FangVentures Google Play profile](https://play.google.com/store/apps/developer?id=FangVentures) lists Rocket Car Landing, Word Porch and Rocket Loader (verified December 11, 2026). The [Apple developer page](https://apps.apple.com/us/developer/fang-ventures-global-llc/id6824660928) lists Rocket Car Landing, Word Porch, Hurricane Hero and Arrow Neon. Rocket Loader’s public listing was separately verified on December 11, 2026 through Apple’s catalog and App Store page. These five released games have a public store listing, but not all five are on both platforms. Hurricane Hero and Arrow Neon do not currently appear in the Google Play catalog; Rocket Loader version 1.0 is now publicly available on the App Store for iPhone and iPad.
 
 Verified download links appear on the homepage, portfolio, each game landing page and all game support/privacy/terms/legal footers. Public App Store links replace the old Hurricane Hero and Arrow Neon TestFlight invitations. Store availability can vary by country and device. Keep the static HTML links and JSON-LD in sync when a new platform is released; Word Porch no longer uses a JavaScript availability override.
 
@@ -46,7 +47,7 @@ Historical context: build 1.0 (5) was previously submitted to the Rocket Loader 
 
 ## Messaging and social preview artwork
 
-All five game landing pages and their support/privacy/terms/legal pages (21 pages) declare a single, static Open Graph image and matching X/Twitter large-image card. Previews use polished promotional artwork, never gameplay screenshots. Each page also includes the image MIME type, dimensions, descriptive alternative text, and an `image_src` fallback. The metadata is delivered in the initial HTML, before styles and scripts, so Messages does not need JavaScript. Game JSON-LD primary images match; screenshot galleries remain unchanged.
+All six game landing pages and existing support/privacy/terms/legal pages (26 pages) declare a single, static Open Graph image and matching X/Twitter large-image card. Previews use polished promotional artwork, never gameplay screenshots. Each page also includes the image MIME type, dimensions, descriptive alternative text, and an `image_src` fallback. The metadata is delivered in the initial HTML, before styles and scripts, so Messages does not need JavaScript. Game JSON-LD primary images match; screenshot galleries remain unchanged.
 
 The inventory, source artwork, dimensions, hashes, and covered pages are recorded in [`assets/games/share-previews.json`](assets/games/share-previews.json). The new JPEG exports preserve the original artwork without cropping. Rocket Loader reuses its approved Earth/Moon/Mars banner. Word Porch uses the scenic San Francisco artwork rather than the old banner containing the previous website address.
 
