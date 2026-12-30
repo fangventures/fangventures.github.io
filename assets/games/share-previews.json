@@ -1,6 +1,6 @@
 {
   "purpose": "Polished artwork for messaging and social previews; never select gameplay screenshots.",
-  "updated": "2026-12-11",
+  "updated": "2026-12-29",
   "games": {
     "rocketcarlanding": {
       "name": "Rocket Car Landing",
@@ -96,6 +96,26 @@
         "rocket-loader/privacy.html",
         "rocket-loader/support.html",
         "rocket-loader/terms.html"
+      ]
+    },
+    "voynich-myth": {
+      "name": "Voynich Myth",
+      "image": "https://fang.ventures/assets/games/voynich-myth-share-v1.jpg",
+      "source": "voynich/assets/manuscript.jpg",
+      "dimensions": [
+        1200,
+        800
+      ],
+      "mime": "image/jpeg",
+      "bytes": 554310,
+      "sha256": "53ba93c11096a3711fef2131ff95b697eaad9158cb615ddf6a2614e388c9426f",
+      "alt": "An illustrated manuscript, a blue flower and a star chart under a brass magnifying glass.",
+      "pages": [
+        "voynich/index.html",
+        "voynich/privacy.html",
+        "voynich/terms.html",
+        "voynich/support.html",
+        "voynich/legal.html"
       ]
     }
   }
