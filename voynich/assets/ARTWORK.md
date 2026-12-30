@@ -2,7 +2,7 @@
 
 The site uses the built-in OpenAI image generation tool for the original manuscript illustration in `manuscript.jpg`, the smaller `cover.jpg` and the social preview `/assets/games/voynich-myth-share-v1.jpg`. The illustration imagines the book and its setting.
 
-The game icon, rosette mark and Wilfrid Voynich illustration come from Voynich Myth. The eleven portrait screenshots show the game running at an iPhone viewport. The sample puzzle uses twelve word crops from folios 75r and 78r of Beinecke MS 408, Yale University Library, via Wikimedia Commons (Public Domain Mark 1.0). Consecutive pairs in numerical order show the EVA transcriptions shedy, qokeedy, daiin, dar, keedy and qokedy. EVA labels represent shapes and do not translate the text.
+The Cipher Lens icon is a 192-pixel export of the Voynich Myth iOS icon. Its magnified glyph is an artistic interpretation. The Wilfrid Voynich illustration comes from the game. The eleven portrait screenshots show the game running at an iPhone viewport. The sample puzzle uses twelve word crops from folios 75r and 78r of Beinecke MS 408, Yale University Library, via Wikimedia Commons (Public Domain Mark 1.0). Consecutive pairs in numerical order show the EVA transcriptions shedy, qokeedy, daiin, dar, keedy and qokedy. EVA labels represent shapes and do not translate the text.
 
 ## Image generation prompt
 
