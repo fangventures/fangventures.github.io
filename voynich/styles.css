@@ -367,7 +367,8 @@ h2 em {
 .result button:hover {
   background: #ffffff13;
 }
-.gallery {
+.gallery,
+.faq {
   background: var(--tint);
 }
 .screens {
@@ -404,6 +405,26 @@ h2 em {
 }
 .history h2 {
   font-size: clamp(46px, 4.5vw, 72px);
+}
+.faq-list details {
+  border-bottom: 1px solid color-mix(in srgb, var(--ink) 22%, transparent);
+}
+.faq-list summary {
+  font-weight: 650;
+  font-size: clamp(17px, 1.5vw, 21px);
+  cursor: pointer;
+  padding-block: 20px;
+}
+.faq-list summary::marker {
+  color: var(--accent);
+}
+.faq-list details p:not(.kicker) {
+  margin: 0 0 22px;
+}
+.faq-list a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 .release {
   display: grid;

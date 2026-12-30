@@ -69,7 +69,7 @@ function startRound() {
       const scrap = new Image();
       scrap.alt = '';
       scrap.draggable = false;
-      scrap.src = 'assets/scrap-' + id + '.png';
+      scrap.src = '/voynich/assets/scrap-' + id + '.png';
       tile.append(scrap);
       tile.addEventListener('click', () => turn(tile));
       return tile;
@@ -87,7 +87,7 @@ deal.addEventListener('click', () => {
 const viewer = document.querySelector('#viewer');
 if (viewer.showModal) {
   const preview = viewer.querySelector('img');
-  document.querySelectorAll('.screens a').forEach((link) => {
+  document.querySelectorAll('.screens a, .fv-media-open').forEach((link) => {
     link.addEventListener('click', (event) => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)
         return;
