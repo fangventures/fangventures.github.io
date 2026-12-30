@@ -114,6 +114,11 @@ img {
   justify-content: space-between;
   min-height: 84px;
 }
+.brand img {
+  border-radius: 22%;
+  height: auto;
+  aspect-ratio: 1;
+}
 .brand {
   font: 700 32px/1 var(--serif);
   gap: 12px;
