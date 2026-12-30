@@ -1,0 +1,46 @@
+name: Recover Pages deployment
+
+on: workflow_dispatch
+
+# Manual fallback for the branch-based Pages build. Deploy only the current main branch.
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-recovery
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Verify the static site
+        run: |
+          test "$(cat CNAME)" = "fang.ventures"
+          test -s index.html
+          test -s games/index.html
+          test -s voynich-myth/index.html
+          test -s voynich/page.js
+          test -s voynich/styles.css
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: .
+      - name: Guard against publishing an outdated commit
+        run: |
+          head=$(git ls-remote https://github.com/fangventures/fangventures.github.io.git refs/heads/main | cut -f1)
+          test "$head" = "$GITHUB_SHA"
+      - name: Deploy to GitHub Pages
+        id: publish
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
