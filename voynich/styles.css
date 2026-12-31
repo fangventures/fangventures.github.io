@@ -228,7 +228,7 @@ h1 {
   gap: 12px;
   margin: 32px 0 0;
 }
-.fv-install-badge.soon {
+.fv-download-actions .fv-install-badge {
   width: auto;
   min-width: 178px;
   justify-content: center;
@@ -237,15 +237,27 @@ h1 {
   gap: 11px;
   border-color: #ffffff52;
 }
-.soon .fv-badge-copy > span {
+.fv-install-badge .fv-badge-copy > span {
   font-size: 12px;
 }
-.soon .fv-badge-copy > strong {
+.fv-install-badge .fv-badge-copy > strong {
   font-size: 23px;
 }
-.soon img {
+.fv-install-badge img {
   width: 29px;
   height: 34px;
+}
+.fv-download-actions a.fv-install-badge {
+  background: #194939;
+  border-color: #dab66b;
+}
+.fv-download-actions a.fv-install-badge:hover {
+  background: #25604c;
+}
+@media (max-width: 520px) {
+  .fv-install-badge .fv-badge-arrow {
+    display: none;
+  }
 }
 .numbers {
   border-block: 1px solid #dab66b4d;
@@ -501,15 +513,15 @@ h2 em {
   }
 }
 @media (max-width: 910px) {
-  .fv-install-badge.soon {
+  .fv-download-actions .fv-install-badge {
     min-width: 0;
     padding: 8px 13px;
     gap: 8px;
   }
-  .soon .fv-badge-copy > strong {
+  .fv-install-badge .fv-badge-copy > strong {
     font-size: 20px;
   }
-  .soon img {
+  .fv-install-badge img {
     width: 25px;
   }
   .top nav {
@@ -593,16 +605,16 @@ h2 em {
     gap: 9px;
     flex-wrap: nowrap;
   }
-  .fv-install-badge.soon {
+  .fv-download-actions .fv-install-badge {
     padding: 7px 12px;
     min-height: 54px;
     gap: 8px;
     border-radius: 10px;
   }
-  .soon .fv-badge-copy > span {
+  .fv-install-badge .fv-badge-copy > span {
     font-size: 11px;
   }
-  .soon .fv-badge-copy > strong {
+  .fv-install-badge .fv-badge-copy > strong {
     font-size: clamp(17px, 4.8vw, 21px);
   }
   .numbers ul {
@@ -663,14 +675,14 @@ h2 em {
   .top .try span {
     display: none;
   }
-  .fv-install-badge.soon {
+  .fv-download-actions .fv-install-badge {
     padding-inline: 8px;
     gap: 6px;
   }
-  .soon img {
+  .fv-install-badge img {
     width: 21px;
   }
-  .soon .fv-badge-copy > span {
+  .fv-install-badge .fv-badge-copy > span {
     font-size: 10px;
   }
   .numbers li {
