@@ -21,7 +21,7 @@ Fang Ventures builds games and apps that make life better, explores frontier AI,
 - [Hurricane Hero](https://fang.ventures/hurricanehero/) — [Download on the App Store](https://apps.apple.com/us/app/hurricane-hero/id6824660926)
 - [Arrow Neon](https://fang.ventures/arrow-neon/) — [Download on the App Store](https://apps.apple.com/us/app/arrow-neon/id6825357648)
 - [Word Porch](https://fang.ventures/word-porch/) — [Available on the App Store](https://apps.apple.com/us/app/word-porch/id6826064587) · [Get it on Google Play](https://play.google.com/store/apps/details?id=com.fangventuresglobal.wordporch)
-- [Voynich Myth](https://fang.ventures/voynich-myth/) — Coming soon to the App Store and Google Play. Try Turning Script on the game page. [Privacy Policy](https://fang.ventures/voynich/privacy.html) · [Terms of Service](https://fang.ventures/voynich/terms.html) · [Support](https://fang.ventures/voynich/support.html) · [Legal & Contact](https://fang.ventures/voynich/legal.html)
+- [Voynich Myth](https://fang.ventures/voynich-myth/) — [Join the iPhone beta on TestFlight](https://testflight.apple.com/join/Mt3bxbPR) or try Turning Script on the game page. App Store and Google Play releases are coming soon. [Privacy Policy](https://fang.ventures/voynich/privacy.html) · [Terms of Service](https://fang.ventures/voynich/terms.html) · [Support](https://fang.ventures/voynich/support.html) · [Legal & Contact](https://fang.ventures/voynich/legal.html)
 
 Static pages include game artwork, videos, support and privacy documents. Shared studio branding is in `games/studio-brand.css`. The existing homepage, fonts and assets are preserved.
 
